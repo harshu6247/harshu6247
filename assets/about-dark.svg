@@ -1,0 +1,26 @@
+<svg fill="none" viewBox="0 0 860 128" width="860" height="128" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <!-- Card 1: Build -->
+  <rect x="8" y="8" width="270" height="112" rx="16" fill="#181322" stroke="#312445" stroke-width="1.2"/>
+  <rect x="28" y="26" width="32" height="5" rx="2.5" fill="#ffb454"/>
+  <text x="28" y="54" fill="#f5effa" font-size="17" font-weight="700" class="sans">Build</text>
+  <text x="28" y="77" fill="#a89bbf" font-size="12.5" class="sans">Full-stack web apps using React,</text>
+  <text x="28" y="96" fill="#a89bbf" font-size="12.5" class="sans">Next.js, TypeScript &amp; Django.</text>
+
+  <!-- Card 2: Explore -->
+  <rect x="295" y="8" width="270" height="112" rx="16" fill="#181322" stroke="#312445" stroke-width="1.2"/>
+  <rect x="315" y="26" width="32" height="5" rx="2.5" fill="#ff6b6b"/>
+  <text x="315" y="54" fill="#f5effa" font-size="17" font-weight="700" class="sans">Explore</text>
+  <text x="315" y="77" fill="#a89bbf" font-size="12.5" class="sans">AI agents, automation workflows</text>
+  <text x="315" y="96" fill="#a89bbf" font-size="12.5" class="sans">and clean developer tooling.</text>
+
+  <!-- Card 3: Contribute -->
+  <rect x="582" y="8" width="270" height="112" rx="16" fill="#181322" stroke="#312445" stroke-width="1.2"/>
+  <rect x="602" y="26" width="32" height="5" rx="2.5" fill="#e85d9e"/>
+  <text x="602" y="54" fill="#f5effa" font-size="17" font-weight="700" class="sans">Contribute</text>
+  <text x="602" y="77" fill="#a89bbf" font-size="12.5" class="sans">Fixing real bugs and shipping PRs</text>
+  <text x="602" y="96" fill="#a89bbf" font-size="12.5" class="sans">in active open-source repos.</text>
+</svg>

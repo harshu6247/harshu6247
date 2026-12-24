@@ -1,114 +1,112 @@
-<svg fill="none" viewBox="0 0 860 220" width="860" height="220" xmlns="http://www.w3.org/2000/svg">
+<svg fill="none" viewBox="0 0 860 236" width="860" height="236" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#07090f"/>
-      <stop offset="55%" stop-color="#0b1020"/>
-      <stop offset="100%" stop-color="#110b22"/>
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffd166"/>
+      <stop offset="50%" stop-color="#ff6b6b"/>
+      <stop offset="100%" stop-color="#c84b9e"/>
     </linearGradient>
-    <linearGradient id="neonDark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f0ff"/>
-      <stop offset="50%" stop-color="#7c5cff"/>
-      <stop offset="100%" stop-color="#ff2e97"/>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffd166"/>
+      <stop offset="50%" stop-color="#ff6b6b"/>
+      <stop offset="100%" stop-color="#e85d9e"/>
     </linearGradient>
-    <linearGradient id="scanDark" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00f0ff" stop-opacity="0.16"/>
-      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffb454" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#e85d9e" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7b52ab" stop-opacity="0.3"/>
     </linearGradient>
-    <pattern id="gridDark" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#00f0ff" stroke-opacity="0.06" stroke-width="1"/>
-    </pattern>
-    <clipPath id="clipType1">
-      <rect x="44" y="64" height="36" width="0">
-        <animate attributeName="width" values="0;0;520;520" keyTimes="0;0.08;0.42;1" dur="5.5s" repeatCount="indefinite"/>
-      </rect>
+    <radialGradient id="glowOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff6b6b" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#c84b9e" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#14101c" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="heroClip">
+      <rect x="8" y="8" width="584" height="220" rx="18"/>
     </clipPath>
-    <clipPath id="clipType2">
-      <rect x="44" y="138" height="28" width="0">
-        <animate attributeName="width" values="0;0;590;590" keyTimes="0;0.45;0.82;1" dur="5.5s" repeatCount="indefinite"/>
-      </rect>
+    <clipPath id="sunClip">
+      <circle cx="515" cy="148" r="78"/>
     </clipPath>
   </defs>
 
   <style>
-    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
-    .scan { animation: scanMove 4.2s linear infinite; }
-    .blink { animation: cursorBlink 0.9s steps(1, end) infinite; }
-    .pulse { animation: statusPulse 2s ease-in-out infinite; }
-    .glow-line { stroke-dasharray: 180 680; animation: borderRun 5s linear infinite; }
-    @keyframes scanMove {
-      0% { transform: translateY(-40px); }
-      100% { transform: translateY(220px); }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .float { animation: sunFloat 7s ease-in-out infinite; }
+    .dot { animation: dotGlow 2.4s ease-in-out infinite; }
+    .bar1 { animation: eq1 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+    .bar2 { animation: eq2 1.9s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+    .bar3 { animation: eq3 1.4s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+    .bar4 { animation: eq4 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+    .bar5 { animation: eq5 1.5s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+    @keyframes sunFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
     }
-    @keyframes cursorBlink {
-      0%, 49% { opacity: 1; }
-      50%, 100% { opacity: 0; }
-    }
-    @keyframes statusPulse {
+    @keyframes dotGlow {
       0%, 100% { opacity: 1; }
       50% { opacity: 0.35; }
     }
-    @keyframes borderRun {
-      0% { stroke-dashoffset: 0; }
-      100% { stroke-dashoffset: -860; }
-    }
+    @keyframes eq1 { 0%,100% { transform: scaleY(0.45); } 50% { transform: scaleY(1); } }
+    @keyframes eq2 { 0%,100% { transform: scaleY(0.95); } 50% { transform: scaleY(0.35); } }
+    @keyframes eq3 { 0%,100% { transform: scaleY(0.55); } 50% { transform: scaleY(1); } }
+    @keyframes eq4 { 0%,100% { transform: scaleY(0.85); } 50% { transform: scaleY(0.4); } }
+    @keyframes eq5 { 0%,100% { transform: scaleY(0.4); } 50% { transform: scaleY(0.9); } }
   </style>
 
-  <!-- Outer card -->
-  <rect x="1" y="1" width="858" height="218" rx="12" fill="url(#bgDark)" stroke="#1e2a4a" stroke-width="1.5"/>
-  <rect x="1" y="1" width="858" height="218" rx="12" fill="url(#gridDark)"/>
+  <!-- Main Left Bento Hero Card -->
+  <rect x="8" y="8" width="584" height="220" rx="18" fill="#14101c" stroke="url(#borderGrad)" stroke-width="1.5"/>
 
-  <!-- Animated neon sweep along top edge -->
-  <line x1="16" y1="2" x2="844" y2="2" stroke="url(#neonDark)" stroke-width="2.5" stroke-linecap="round" class="glow-line"/>
+  <g clip-path="url(#heroClip)">
+    <!-- Soft sunset aura -->
+    <circle cx="515" cy="148" r="155" fill="url(#glowOrb)"/>
 
-  <!-- Scanline overlay -->
-  <rect x="2" y="0" width="856" height="38" fill="url(#scanDark)" class="scan"/>
+    <!-- Synthwave stylized sun with horizon cutouts -->
+    <g class="float">
+      <circle cx="515" cy="148" r="78" fill="url(#sunGrad)" opacity="0.88"/>
+      <g clip-path="url(#sunClip)">
+        <rect x="425" y="138" width="180" height="4" fill="#14101c" opacity="0.85"/>
+        <rect x="425" y="150" width="180" height="5.5" fill="#14101c" opacity="0.88"/>
+        <rect x="425" y="164" width="180" height="7" fill="#14101c" opacity="0.92"/>
+        <rect x="425" y="180" width="180" height="9" fill="#14101c" opacity="0.95"/>
+        <rect x="425" y="198" width="180" height="12" fill="#14101c"/>
+      </g>
+    </g>
 
-  <!-- Terminal top bar -->
-  <circle cx="28" cy="24" r="5" fill="#ff5f56"/>
-  <circle cx="46" cy="24" r="5" fill="#ffbd2e"/>
-  <circle cx="64" cy="24" r="5" fill="#27c93f"/>
-  <text x="90" y="28" fill="#6b7a99" font-size="12" class="mono">zsh — harshu6247@github:~ — 80x24</text>
-
-  <!-- Live status badge -->
-  <circle cx="754" cy="24" r="4" fill="#00f5a0" class="pulse"/>
-  <text x="765" y="28" fill="#00f5a0" font-size="11" font-weight="600" letter-spacing="1" class="mono">ONLINE</text>
-
-  <!-- Divider under title bar -->
-  <line x1="1" y1="42" x2="859" y2="42" stroke="#1b2540" stroke-width="1"/>
-
-  <!-- Corner HUD brackets -->
-  <path d="M 18 196 L 18 206 L 28 206" fill="none" stroke="#00f0ff" stroke-width="1.5" stroke-opacity="0.7"/>
-  <path d="M 842 196 L 842 206 L 832 206" fill="none" stroke="#ff2e97" stroke-width="1.5" stroke-opacity="0.7"/>
-
-  <!-- Prompt 1 -->
-  <text x="44" y="88" font-size="18" class="mono" fill="#00f0ff">$</text>
-  <g clip-path="url(#clipType1)">
-    <text x="64" y="88" font-size="18" class="mono" fill="#e6edf3">whoami --verbose</text>
+    <!-- Subtle editorial grid accent lines -->
+    <line x1="8" y1="196" x2="592" y2="196" stroke="#ff6b6b" stroke-opacity="0.18" stroke-width="1"/>
+    <line x1="8" y1="210" x2="592" y2="210" stroke="#e85d9e" stroke-opacity="0.12" stroke-width="1"/>
   </g>
 
-  <!-- Main name -->
-  <text x="44" y="128" font-size="34" font-weight="800" class="mono" fill="url(#neonDark)" letter-spacing="0.5">Harsh Raj</text>
+  <!-- Handle pill -->
+  <rect x="38" y="38" width="114" height="26" rx="13" fill="#231a30" stroke="#ff6b6b" stroke-opacity="0.38" stroke-width="1"/>
+  <circle cx="54" cy="51" r="3.5" fill="#ffb454" class="dot"/>
+  <text x="64" y="55" fill="#f5d0c5" font-size="12" font-weight="600" class="sans">@harshu6247</text>
 
-  <!-- Prompt 2 (role) -->
-  <g clip-path="url(#clipType2)">
-    <text x="44" y="160" font-size="15" class="mono" fill="#9fb0d0">&gt; Full-Stack Dev  |  AI &amp; Open Source  |  Shipping Code</text>
-  </g>
-  <rect x="44" y="176" width="10" height="16" fill="#00f0ff" class="blink"/>
-  <text x="62" y="189" font-size="12" class="mono" fill="#566789">[CTRL+C to exit terminal]</text>
+  <!-- Editorial Headline -->
+  <text x="38" y="122" fill="url(#titleGrad)" font-size="52" font-weight="800" letter-spacing="-1.2" class="sans">Harsh Raj</text>
 
-  <!-- Telemetry widget -->
-  <g transform="translate(650, 72)" class="mono" font-size="11">
-    <rect x="0" y="0" width="180" height="94" rx="6" fill="#0b1224" fill-opacity="0.88" stroke="#1e2d52" stroke-width="1"/>
-    <text x="12" y="20" fill="#7c5cff" font-weight="700">SYS.TELEMETRY</text>
-    <text x="12" y="40" fill="#6b7a99">MODE</text>
-    <text x="168" y="40" fill="#00f0ff" text-anchor="end">BUILD</text>
-    <text x="12" y="59" fill="#6b7a99">FOCUS</text>
-    <rect x="78" y="50" width="90" height="8" rx="4" fill="#18233d"/>
-    <rect x="78" y="50" width="68" height="8" rx="4" fill="url(#neonDark)">
-      <animate attributeName="width" values="52;84;64;78;52" dur="3.8s" repeatCount="indefinite"/>
-    </rect>
-    <text x="12" y="79" fill="#6b7a99">STATUS</text>
-    <text x="168" y="79" fill="#00f5a0" text-anchor="end">SHIPPING</text>
+  <!-- Subtitle -->
+  <text x="40" y="156" fill="#d9cfe8" font-size="17" font-weight="500" class="sans">Full-Stack Developer &amp; AI Builder</text>
+  <text x="40" y="180" fill="#9c8fb3" font-size="13.5" class="sans">Crafting modern web apps, automations &amp; open-source fixes.</text>
+
+  <!-- Right Top Bento Card: Creative Rhythm -->
+  <rect x="608" y="8" width="244" height="102" rx="18" fill="#181322" stroke="#312445" stroke-width="1.2"/>
+  <text x="630" y="36" fill="#ffb454" font-size="11" font-weight="700" letter-spacing="1.4" class="sans">FOCUS AREAS</text>
+  <text x="630" y="60" fill="#f5effa" font-size="18" font-weight="700" class="sans">Web • AI • OSS</text>
+  <text x="630" y="80" fill="#9c8fb3" font-size="12" class="sans">TypeScript, Python &amp; Django</text>
+
+  <!-- Minimal Animated Equalizer Bars -->
+  <g transform="translate(794, 48)">
+    <rect x="0" y="0" width="5" height="32" rx="2.5" fill="#ffd166" class="bar1"/>
+    <rect x="8" y="0" width="5" height="32" rx="2.5" fill="#ff9e5e" class="bar2"/>
+    <rect x="16" y="0" width="5" height="32" rx="2.5" fill="#ff6b6b" class="bar3"/>
+    <rect x="24" y="0" width="5" height="32" rx="2.5" fill="#e85d9e" class="bar4"/>
+    <rect x="32" y="0" width="5" height="32" rx="2.5" fill="#a855f7" class="bar5"/>
   </g>
+
+  <!-- Right Bottom Bento Card: Status -->
+  <rect x="608" y="126" width="244" height="102" rx="18" fill="#181322" stroke="#312445" stroke-width="1.2"/>
+  <text x="630" y="154" fill="#e85d9e" font-size="11" font-weight="700" letter-spacing="1.4" class="sans">CURRENTLY</text>
+  <circle cx="635" cy="176" r="4.5" fill="#ff6b6b" class="dot"/>
+  <text x="648" y="181" fill="#f5effa" font-size="17" font-weight="700" class="sans">Shipping Projects</text>
+  <text x="630" y="203" fill="#9c8fb3" font-size="12" class="sans">Open to collaborating &amp; building</text>
 </svg>
